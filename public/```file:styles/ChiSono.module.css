@@ -1,0 +1,15 @@
+```css
+/*Aggiungere stili specifici per la pagina Chi Sono, se necessario*/
+.main {
+  padding: 2rem;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.description {
+  font-size: 1rem;
+  line-height: 1.6;
+}
